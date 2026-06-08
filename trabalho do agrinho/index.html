@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal Matemática II</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Portal de Matemática II</h1>
+        <p>Explore conceitos e calcule fórmulas em tempo real</p>
+    </header>
+
+    <main class="container">
+        <section class="card">
+            <h2>1. Geometria Espacial (Cilindro)</h2>
+            <p>O volume de um cilindro é dado por: $V = \pi \cdot r^2 \cdot h$</p>
+            <div class="form-group">
+                <label for="raio">Raio da base (r):</label>
+                <input type="number" id="raio" placeholder="Ex: 3">
+            </div>
+            <div class="form-group">
+                <label for="altura">Altura (h):</label>
+                <input type="number" id="altura" placeholder="Ex: 5">
+            </div>
+            <button onclick="calcularCilindro()">Calcular Volume</button>
+            <div class="resultado" id="res-cilindro"></div>
+        </section>
+
+        <section class="card">
+            <h2>2. Teorema de Pitágoras</h2>
+            <p>Em um triângulo retângulo: $a^2 + b^2 = c^2$</p>
+            <div class="form-group">
+                <label for="catetoA">Cateto A:</label>
+                <input type="number" id="catetoA" placeholder="Ex: 3">
+            </div>
+            <div class="form-group">
+                <label for="catetoB">Cateto B:</label>
+                <input type="number" id="catetoB" placeholder="Ex: 4">
+            </div>
+            <button onclick="calcularPitagoras()">Calcular Hipotenusa</button>
+            <div class="resultado" id="res-pitagoras"></div>
+        </section>
+
+        <section class="card">
+            <h2>3. Função Afim (1º Grau)</h2>
+            <p>Descubra a raiz da função: $f(x) = ax + b$</p>
+            <div class="form-group">
+                <label for="coefA">Coeficiente a:</label>
+                <input type="number" id="coefA" placeholder="Ex: 2">
+            </div>
+            <div class="form-group">
+                <label for="coefB">Coeficiente b:</label>
+                <input type="number" id="coefB" placeholder="Ex: -4">
+            </div>
+            <button onclick="calcularRaiz()">Calcular Raiz (x)</button>
+            <div class="resultado" id="res-raiz"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 - Desenvolvido para estudos de Matemática II</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</body>
+</html>
